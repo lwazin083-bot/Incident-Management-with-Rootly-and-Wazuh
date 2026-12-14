@@ -10,3 +10,19 @@ Incident Management is all about detecting issues early, responding quickly and 
   <li>Rootly receives the alert via a webhook</li>
   <li>An incident is created</li>
 </ol>
+<br/>
+<br/>
+<p align="center">
+Create a Webhook in Rootly <br/>
+<img src="https://i.imgur.com/jDeIVjz.png" height="80%" width="80%"/>
+<br/>
+<br/>
+Add source <br>
+<img src="https://i.imgur.com/JvwHxdk.png" height="80%" width="80%"/>
+<br/>
+<br/>
+Add fields to the alert source <br/>
+<img src="https://i.imgur.com/5GjSvhc.png" height="80%" width="80%"/>
+<br/>
+<br/>
+
