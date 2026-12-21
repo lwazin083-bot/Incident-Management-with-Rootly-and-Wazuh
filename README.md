@@ -25,4 +25,9 @@ Add fields to the alert source <br/>
 <img src="https://i.imgur.com/5GjSvhc.png" height="80%" width="80%"/>
 <br/>
 <br/>
+SSH into the Manager VM and create the integration script <i>sudo nano /var/ossec/integration/custom-rootly</i> <br/>
+<img src="https://i.imgur.com/a3L7gGJ.png" height="80%" width="80%"/>
+<br/>
+<br/>
+
 
