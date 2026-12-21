@@ -29,5 +29,10 @@ SSH into the Manager VM and create the integration script: <i>sudo nano /var/oss
 <img src="https://i.imgur.com/a3L7gGJ.png" height="80%" width="80%"/>
 <br/>
 <br/>
+Set permissions so Wazuh can run the script, then verify <br/>
+<img src="https://i.imgur.com/cG7CoJg.png" height="80%" width="80%"/>
+<br/>
+<br/>
+
 
 
