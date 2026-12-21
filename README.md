@@ -35,6 +35,16 @@ Set permissions so Wazuh can run the script, then verify <br/>
 The detection rule is added: <i>sudo nano /var/ossec/etc/rules/local_rules.xml</i>
 <br/>
 <br/>
+Enable the integration <br/>
+<img src="https://i.imgur.com/AtfMNrz.png" height="80%" width="80%"/>
+<br/>
+<br/>
+Testing the detection in the agent in the agent VM by trying to log in as a user that does not exist<br/>
+<img src="https://i.imgur.com/QEfg4dn.png" height="80%" width="80%"/>
+<br/>
+<br/>
+
+
 
 
 
