@@ -32,7 +32,10 @@ SSH into the Manager VM and create the integration script: <i>sudo nano /var/oss
 Set permissions so Wazuh can run the script, then verify <br/>
 <img src="https://i.imgur.com/cG7CoJg.png" height="80%" width="80%"/>
 <br/>
+The detection rule is added: <i>sudo nano /var/ossec/etc/rules/local_rules.xml</i>
 <br/>
+<br/>
+
 
 
 
