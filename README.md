@@ -47,6 +47,27 @@ In the manager VM terminal, we run the checks. starting with the Wazuh alert, wi
 <img src="https://i.imgur.com/WSgamKj.png" height="80%" width="80%"/>
 <br/>
 <br/>
+From Rootly, we can see the events and the fields. <br/>
+<img src="https://i.imgur.com/bzwJeSW.png" height="80%" width="80%"/>
+<br/>
+<img src="https://i.imgur.com/SeS4ARr.png" height="80%" width="80%"/>
+<br/>
+<br/>
+From an alert we can create an incident. <br/>
+<img src="https://i.imgur.com/YvuZjb9.png" height="80%" width="80%"/>
+<br/>
+<img src="https://i.imgur.com/L4xnZkU.png" height="80%" width="80%"/>
+<br/>
+<br/>
+As seen from Wazuh dashboard. <br/>
+<img src="https://i.imgur.com/AzLRlOJ.png" height="80%" width="80%"/>
+<br/>
+<img src="https://i.imgur.com/W11Z19j.png" height="80%" width="80%"/>
+<br/>
+<br/>
+
+
+
 
 
 
