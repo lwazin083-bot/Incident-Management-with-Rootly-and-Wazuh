@@ -43,7 +43,10 @@ Testing the detection in the agent VM by trying to log in as a user that does no
 <img src="https://i.imgur.com/QEfg4dn.png" height="80%" width="80%"/>
 <br/>
 <br/>
-
+In the manager VM terminal, we run the checks. starting with the Wazuh alert, with the command "<i>sudo grep -a "101556" /var/ossec/logs/alerts/alerts.log | tail -n 3</i>". Then the integration log "<i>sudo tail -n 15 /var/ossec/logs/integrations-rootly.log</i>". As we can see in the output, The integration works. On Wazuh side: rule "101556" is firing repeatedly. Script side: every payload gets <b>Rootly response 200</b>, Rootly accepted the alert and processes it in the background. However, some of these alerts are not from our tests. The log lines show real internet scanners (<b>Invalid user deploy</b>, <b>Invalid user admin</b> from public IPs) probing our SSH port. So the pipeline has already handled genuine brute-force traffic. <br/>
+<img src="https://i.imgur.com/WSgamKj.png" height="80%" width="80%"/>
+<br/>
+<br/>
 
 
 
