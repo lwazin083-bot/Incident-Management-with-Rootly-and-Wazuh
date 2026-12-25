@@ -82,6 +82,17 @@ From the manager VM we can see 'unauthorized attempt to use sudo (privilege esca
 <img src="https://i.imgur.com/pzgpeOo.png" height="80%" width="80%"/>
 <br/>
 <br/>
+The events have been forwarded to rootly <br/>
+<img src="https://i.imgur.com/BROEQXJ.png" height="80%" width="80%"/>
+<br/>
+<br/>
+From Rootly we can handle the events <br/>
+<img src="https://i.imgur.com/VY1S9si.png" height="80%" width="80%"/>
+<br/>
+<img src="https://i.imgur.com/mFhVJg2.png" height="80%" width="80%"/>
+<br/>
+
+
 
 
 
