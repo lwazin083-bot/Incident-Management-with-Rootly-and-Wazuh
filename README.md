@@ -39,7 +39,7 @@ Enable the integration <br/>
 <img src="https://i.imgur.com/AtfMNrz.png" height="80%" width="80%"/>
 <br/>
 <br/>
-Testing the detection in the agent in the agent VM by trying to log in as a user that does not exist<br/>
+Testing the detection in the agent VM by trying to log in as a user that does not exist<br/>
 <img src="https://i.imgur.com/QEfg4dn.png" height="80%" width="80%"/>
 <br/>
 <br/>
