@@ -65,6 +65,24 @@ As seen from Wazuh dashboard. <br/>
 <img src="https://i.imgur.com/W11Z19j.png" height="80%" width="80%"/>
 <br/>
 <br/>
+The goal and architecture of the system: Wazuh detects, the custom script fowards, and Rootly handles the incident.
+<br/>
+<br/>
+We can also simulate other behaviours, let us see the pipeline forward another Wazuh rule we point it at. 
+<br/>
+<br/>
+We can simulate privilege abuse, adding users. <br/>
+<img src="https://i.imgur.com/0T0ULWf.png" height="80%" width="80%"/>
+<br/>
+attempting to escalate privileges <br/>
+<img src="https://i.imgur.com/P3XkM59.png" height="80%" width="80%"/>
+<br/>
+<br/>
+From the manager VM we can see 'unauthorized attempt to use sudo (privilege escalation attempt)" <br/>
+<img src="https://i.imgur.com/pzgpeOo.png" height="80%" width="80%"/>
+<br/>
+<br/>
+
 
 
 
